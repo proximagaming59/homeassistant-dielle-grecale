@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dielle Grecale 70 en local",
+        "description": "IP du module Wi-Fi (TCP 80). Test de lecture seule 2WL à la configuration.",
+        "data": {
+          "name": "Nom du poêle",
+          "host": "Adresse IP locale"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de lire le module : vérifiez l'adresse IP et le port 80"
+    },
+    "abort": {
+      "already_configured": "Ce module est déjà configuré"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Commandes locales Dielle Grecale 70",
+        "description": "Autorisation des commandes",
+        "data": {
+          "enable_2wc_commands_v070": "écriture sur le poele",
+          "enable_experimental_setpoint": "thermostat",
+          "enable_experimental_power": "marche arret",
+          "enable_experimental_flame": "Puissance de la flamme",
+          "enable_experimental_fan": "puissance de la ventilation"
+        }
+      }
+    }
+  }
+}

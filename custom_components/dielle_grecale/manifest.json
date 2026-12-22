@@ -1,0 +1,12 @@
+{
+  "domain": "dielle_grecale",
+  "name": "Dielle Grecale 70 - Local",
+  "version": "0.9.8",
+  "documentation": "https://github.com/pafernanr/homeassistant-4heatlite",
+  "issue_tracker": "https://github.com/phendrickx/4heat_dielle/issues",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "requirements": [],
+  "iot_class": "local_polling"
+}

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dielle Grecale 70 en local",
+        "description": "IP du module Wi-Fi (TCP 80). Test de lecture seule 2WL à la configuration.",
+        "data": {
+          "name": "Nom du poêle",
+          "host": "Adresse IP locale"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de lire le module : vérifiez l'adresse IP et le port 80"
+    },
+    "abort": {
+      "already_configured": "Ce module est déjà configuré"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Commandes locales Dielle Grecale 70 — tests expérimentaux",
+        "description": "La lecture est validée. Les écritures 2WC ne sont PAS validées sur ce poêle. Nouvelle autorisation obligatoire pour la version 0.7 : les permissions antérieures ne sont pas reprises. Activez UNIQUEMENT la consigne au premier essai. Flamme et surtout ventilation : commandes expérimentales, la trame ventilation est inférée et non documentée. Effectuez les essais en présence d’une personne, jamais durant allumage/extinction/alarme, et jamais dans une automatisation sans validation préalable.",
+        "data": {
+          "enable_2wc_commands_v070": "J’accepte de tester les commandes locales 2WC v0.7 (non validées)",
+          "enable_experimental_setpoint": "Autoriser la consigne 10–40 °C (test 2WC)",
+          "enable_experimental_power": "Autoriser marche/arrêt (test 2WC)",
+          "enable_experimental_flame": "Autoriser puissance de flamme P1–P5 (test 2WC)",
+          "enable_experimental_fan": "Autoriser ventilation P1–P5 (trame inférée, non validée)"
+        }
+      }
+    }
+  }
+}

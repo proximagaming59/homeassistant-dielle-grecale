@@ -1,0 +1,12 @@
+0.9.6 : P6 affiche Auto pour flamme et ventilation, sans changement
+         du protocole (Auto est toujours le niveau 6).
+         Les deux sélecteurs natifs sont nommés Mode de chauffe et
+         Mode de ventilation, en conservant leurs identifiants.
+         Le preset mode du thermostat est supprimé, car le libellé
+         Préréglage de l’interface native Home Assistant est fixe.
+         Le mode ventilateur du thermostat est conservé avec Auto.
+0.9.5 : actualisation automatique toutes les 60 secondes.
+0.9.4 : prise en charge de P6 / Auto.
+0.9.3 : base des commandes locales validée par l’utilisateur.
+
+0.9.7 - Ajout vues granulés et prix du sac dans l’appareil; aucune commande 2WC modifiée.
